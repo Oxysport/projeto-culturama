@@ -13,7 +13,7 @@
     <main>
         <section> 
             <form action="" method="get">
-                <fieldset>     
+                <!-- <fieldset>     
                     <legend>Informações Pessoais</legend>
                     <label for="userName">Nome:</label>
                     <input type="text" name="userName" placeholder="Digite seu nome" required>
@@ -32,12 +32,21 @@
                     <br>    
                     <label for="userImage" >Envie seu arquivo:</label>
                     <input type="file" name="userImage" accept="image/*" required>
-            </fieldset>
+            </fieldset> -->
                     
-             
+                <fieldset>
+                    <legend>Perfil</legend>
+                    
+                    <input type="radio" name="userGender" value="Masculino">
+                    <label for="userGender">Masculino</label>
+
+                    <input type="radio" name="userGender" value="Feminino">
+                    <label for="userGender">Feminino</label>
+
+                    <input type="radio" name="userGender" value="Prefiro não informar">
+                    <label for="userGender">Prefiro não informar</label>
+                </fieldset>
                 
-
-
                 <button type="submit">Enviar</button>
             </form>
         </section> 
